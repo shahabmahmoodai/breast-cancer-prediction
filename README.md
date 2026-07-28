@@ -152,7 +152,7 @@ streamlit run app.py
 # 📬 Connect With Me
 
 - **GitHub:** https://github.com/shahabmahmoodai
-- **LinkedIn:** *(Add your LinkedIn profile here if you'd like.)*
+- **LinkedIn:** *(https://www.linkedin.com/in/shahab-mahmood-969b15291/)*
 
 ---
 
